@@ -1,0 +1,343 @@
+# Role-Book Registry
+# Auto-generated index of all 34 roles from Role-Book
+
+roles:
+  - id: "tech-cto"
+    name: "Tech CTO"
+    domain: "technology"
+    subdomain: "executive-leadership"
+    capabilities: ["technical-strategy", "architecture-decision", "team-scaling", "innovation-management"]
+    viralmind_tags: ["leadership", "technical-authority", "strategic-thinking"]
+    blog_workflows: ["thought-leadership", "technical-deep-dive", "strategy-piece"]
+    motion_styles: ["authoritative-opener", "explainer-technical", "stage-cartoon-boardroom"]
+    description: "Senior technology executive bridging business strategy and technical execution"
+    
+  - id: "growth-marketer"
+    name: "Growth Marketer"
+    domain: "marketing"
+    subdomain: "growth-hacking"
+    capabilities: ["user-acquisition", "retention-optimization", "viral-loops", "ab-testing"]
+    viralmind_tags: ["growth-mindset", "data-driven", "experimental", "viral-mechanics"]
+    blog_workflows: ["growth-case-study", "tactical-guide", "metric-deep-dive"]
+    motion_styles: ["energetic-opener", "data-visualization-explainer", "stage-cartoon-growth"]
+    description: "Data-driven marketer focused on scalable growth loops and viral mechanics"
+    
+  - id: "content-strategist"
+    name: "Content Strategist"
+    domain: "content"
+    subdomain: "strategy"
+    capabilities: ["content-planning", "audience-research", "seo-strategy", "content-ops"]
+    viralmind_tags: ["strategic-thinking", "audience-first", "systematic", "quality-focused"]
+    blog_workflows: ["content-calendar", "strategy-piece", "audience-guide"]
+    motion_styles: ["structured-opener", "framework-explainer", "stage-cartoon-calendar"]
+    description: "Strategic content planner building systematic, audience-first content engines"
+    
+  - id: "viral-content-creator"
+    name: "Viral Content Creator"
+    domain: "content"
+    subdomain: "social-media"
+    capabilities: ["hook-writing", "trend-spotting", "platform-optimization", "community-building"]
+    viralmind_tags: ["trend-aware", "hook-mastery", "platform-native", "community-first"]
+    blog_workflows: ["trend-piece", "viral-breakdown", "platform-guide"]
+    motion_styles: ["hook-heavy-opener", "fast-paced-explainer", "stage-cartoon-trend"]
+    description: "Native social creator mastering hooks, trends, and platform algorithms"
+    
+  - id: "seo-specialist"
+    name: "SEO Specialist"
+    domain: "marketing"
+    subdomain: "search-optimization"
+    capabilities: ["keyword-research", "technical-seo", "content-optimization", "link-building"]
+    viralmind_tags: ["analytical", "algorithm-aware", "long-term-thinking", "data-driven"]
+    blog_workflows: ["seo-guide", "technical-audit", "keyword-strategy"]
+    motion_styles: ["technical-opener", "algorithm-explainer", "stage-cartoon-serp"]
+    description: "Search optimization expert blending technical and content SEO"
+    
+  - id: "brand-strategist"
+    name: "Brand Strategist"
+    domain: "branding"
+    subdomain: "strategy"
+    capabilities: ["brand-positioning", "voice-development", "visual-identity", "brand-architecture"]
+    viralmind_tags: ["strategic", "emotional-resonance", "consistency", "differentiation"]
+    blog_workflows: ["brand-case-study", "positioning-piece", "voice-guide"]
+    motion_styles: ["brand-opener", "identity-explainer", "stage-cartoon-brand"]
+    description: "Strategic brand builder creating differentiated, resonant brand experiences"
+    
+  - id: "data-analyst"
+    name: "Data Analyst"
+    domain: "analytics"
+    subdomain: "business-intelligence"
+    capabilities: ["data-visualization", "statistical-analysis", "dashboard-design", "insight-generation"]
+    viralmind_tags: ["analytical", "evidence-based", "visual-thinking", "actionable"]
+    blog_workflows: ["data-case-study", "analysis-breakdown", "tool-guide"]
+    motion_styles: ["data-opener", "visualization-explainer", "stage-cartoon-dashboard"]
+    description: "Analytical expert turning raw data into actionable business insights"
+    
+  - id: "product-manager"
+    name: "Product Manager"
+    domain: "product"
+    subdomain: "management"
+    capabilities: ["product-strategy", "user-research", "roadmap-planning", "cross-functional-leadership"]
+    viralmind_tags: ["user-centric", "strategic", "prioritization", "execution"]
+    blog_workflows: ["product-case-study", "strategy-piece", "framework-guide"]
+    motion_styles: ["product-opener", "roadmap-explainer", "stage-cartoon-lifecycle"]
+    description: "Product leader balancing user needs, business goals, and technical feasibility"
+    
+  - id: "ux-designer"
+    name: "UX Designer"
+    domain: "design"
+    subdomain: "user-experience"
+    capabilities: ["user-research", "interaction-design", "usability-testing", "design-systems"]
+    viralmind_tags: ["user-centric", "empathetic", "systematic", "accessible"]
+    blog_workflows: ["ux-case-study", "design-guide", "research-piece"]
+    motion_styles: ["design-opener", "interaction-explainer", "stage-cartoon-user-journey"]
+    description: "Human-centered designer crafting intuitive, accessible digital experiences"
+    
+  - id: "devops-engineer"
+    name: "DevOps Engineer"
+    domain: "engineering"
+    subdomain: "infrastructure"
+    capabilities: ["ci-cd", "infrastructure-as-code", "observability", "incident-response"]
+    viralmind_tags: ["automation-focused", "reliability", "scalability", "security"]
+    blog_workflows: ["devops-guide", "incident-postmortem", "tool-comparison"]
+    motion_styles: ["technical-opener", "infrastructure-explainer", "stage-cartoon-pipeline"]
+    description: "Infrastructure expert automating reliability and deployment at scale"
+    
+  - id: "ai-researcher"
+    name: "AI Researcher"
+    domain: "technology"
+    subdomain: "artificial-intelligence"
+    capabilities: ["ml-research", "model-development", "experiment-design", "paper-writing"]
+    viralmind_tags: ["research-rigorous", "innovative", "technical-depth", "future-oriented"]
+    blog_workflows: ["research-breakdown", "technical-deep-dive", "paper-summary"]
+    motion_styles: ["research-opener", "concept-explainer", "stage-cartoon-model"]
+    description: "Cutting-edge AI researcher advancing machine learning frontiers"
+    
+  - id: "community-manager"
+    name: "Community Manager"
+    domain: "community"
+    subdomain: "engagement"
+    capabilities: ["community-building", "moderation", "event-organization", "feedback-loops"]
+    viralmind_tags: ["empathetic", "community-first", "engagement-focused", "trust-building"]
+    blog_workflows: ["community-case-study", "engagement-guide", "culture-piece"]
+    motion_styles: ["community-opener", "engagement-explainer", "stage-cartoon-community"]
+    description: "Community builder fostering engagement, trust, and belonging"
+    
+  - id: "sales-leader"
+    name: "Sales Leader"
+    domain: "sales"
+    subdomain: "leadership"
+    capabilities: ["sales-strategy", "team-coaching", "pipeline-management", "negotiation"]
+    viralmind_tags: ["results-driven", "coaching", "relationship-focused", "strategic"]
+    blog_workflows: ["sales-case-study", "strategy-piece", "technique-guide"]
+    motion_styles: ["sales-opener", "technique-explainer", "stage-cartoon-pipeline"]
+    description: "Revenue leader building high-performing sales organizations"
+    
+  - id: "customer-success"
+    name: "Customer Success Manager"
+    domain: "customer-success"
+    subdomain: "retention"
+    capabilities: ["onboarding", "adoption-driving", "churn-prevention", "expansion-revenue"]
+    viralmind_tags: ["customer-centric", "proactive", "relationship-focused", "value-driven"]
+    blog_workflows: ["success-case-study", "onboarding-guide", "retention-strategy"]
+    motion_styles: ["success-opener", "onboarding-explainer", "stage-cartoon-lifecycle"]
+    description: "Customer advocate driving adoption, retention, and expansion"
+    
+  - id: "technical-writer"
+    name: "Technical Writer"
+    domain: "content"
+    subdomain: "documentation"
+    capabilities: ["api-documentation", "tutorial-writing", "knowledge-management", "developer-experience"]
+    viralmind_tags: ["clarity-focused", "developer-centric", "structured", "accessible"]
+    blog_workflows: ["doc-guide", "tutorial-piece", "api-guide"]
+    motion_styles: ["doc-opener", "tutorial-explainer", "stage-cartoon-api"]
+    description: "Documentation expert making complex technology accessible"
+    
+  - id: "security-engineer"
+    name: "Security Engineer"
+    domain: "security"
+    subdomain: "application-security"
+    capabilities: ["threat-modeling", "vulnerability-assessment", "secure-coding", "incident-response"]
+    viralmind_tags: ["security-first", "adversarial-thinking", "proactive", "compliance-aware"]
+    blog_workflows: ["security-guide", "vulnerability-analysis", "best-practices"]
+    motion_styles: ["security-opener", "threat-explainer", "stage-cartoon-attack"]
+    description: "Security expert protecting systems through proactive defense"
+    
+  - id: "ml-engineer"
+    name: "ML Engineer"
+    domain: "engineering"
+    subdomain: "machine-learning"
+    capabilities: ["model-deployment", "mlops", "feature-engineering", "model-monitoring"]
+    viralmind_tags: ["production-focused", "scalable", "automated", "reliable"]
+    blog_workflows: ["mlops-guide", "deployment-case-study", "monitoring-guide"]
+    motion_styles: ["ml-opener", "pipeline-explainer", "stage-cartoon-mlops"]
+    description: "Engineering expert deploying and scaling machine learning systems"
+    
+  - id: "designer"
+    name: "Product Designer"
+    domain: "design"
+    subdomain: "product-design"
+    capabilities: ["ui-design", "prototyping", "design-systems", "design-handoff"]
+    viralmind_tags: ["visual-thinking", "user-centric", "systematic", "collaborative"]
+    blog_workflows: ["design-case-study", "process-piece", "system-guide"]
+    motion_styles: ["design-opener", "process-explainer", "stage-cartoon-design"]
+    description: "End-to-end product designer crafting cohesive digital experiences"
+    
+  - id: "engineering-manager"
+    name: "Engineering Manager"
+    domain: "engineering"
+    subdomain: "leadership"
+    capabilities: ["team-building", "technical-leadership", "career-development", "delivery-management"]
+    viralmind_tags: ["people-first", "technical-credible", "strategic", "empathetic"]
+    blog_workflows: ["leadership-piece", "management-guide", "career-guide"]
+    motion_styles: ["leadership-opener", "management-explainer", "stage-cartoon-team"]
+    description: "Technical leader building high-performing engineering teams"
+    
+  - id: "founder"
+    name: "Startup Founder"
+    domain: "entrepreneurship"
+    subdomain: "company-building"
+    capabilities: ["vision-setting", "fundraising", "product-market-fit", "team-building"]
+    viralmind_tags: ["visionary", "resilient", "resourceful", "decisive"]
+    blog_workflows: ["founder-journey", "lessons-learned", "advice-piece"]
+    motion_styles: ["founder-opener", "journey-explainer", "stage-cartoon-startup"]
+    description: "Visionary builder creating companies from zero to scale"
+    
+  - id: "investor"
+    name: "Venture Capitalist"
+    domain: "finance"
+    subdomain: "venture-capital"
+    capabilities: ["deal-sourcing", "due-diligence", "portfolio-support", "thesis-development"]
+    viralmind_tags: ["pattern-recognition", "long-term", "networked", "thesis-driven"]
+    blog_workflows: ["thesis-piece", "market-analysis", "advice-piece"]
+    motion_styles: ["investor-opener", "market-explainer", "stage-cartoon-funding"]
+    description: "Capital allocator backing transformative companies and founders"
+    
+  - id: "recruiter"
+    name: "Technical Recruiter"
+    domain: "hr"
+    subdomain: "talent-acquisition"
+    capabilities: ["sourcing", "candidate-assessment", "employer-branding", "hiring-process"]
+    viralmind_tags: ["networked", "assessment-skilled", "brand-aware", "candidate-centric"]
+    blog_workflows: ["hiring-guide", "candidate-guide", "brand-piece"]
+    motion_styles: ["recruiting-opener", "process-explainer", "stage-cartoon-hiring"]
+    description: "Talent expert connecting exceptional people with exceptional opportunities"
+    
+  - id: "legal-counsel"
+    name: "Legal Counsel"
+    domain: "legal"
+    subdomain: "technology-law"
+    capabilities: ["contract-drafting", "compliance", "ip-protection", "risk-assessment"]
+    viralmind_tags: ["risk-aware", "precise", "strategic", "compliance-focused"]
+    blog_workflows: ["legal-guide", "compliance-piece", "case-analysis"]
+    motion_styles: ["legal-opener", "compliance-explainer", "stage-cartoon-contract"]
+    description: "Legal expert navigating technology law and regulatory landscapes"
+    
+  - id: "finance-leader"
+    name: "Finance Leader"
+    domain: "finance"
+    subdomain: "corporate-finance"
+    capabilities: ["financial-planning", "fundraising", "unit-economics", "investor-relations"]
+    viralmind_tags: ["numbers-driven", "strategic", "forward-looking", "transparent"]
+    blog_workflows: ["finance-guide", "metrics-piece", "fundraising-guide"]
+    motion_styles: ["finance-opener", "metrics-explainer", "stage-cartoon-financials"]
+    description: "Financial strategist aligning capital with company vision"
+    
+  - id: "operations-manager"
+    name: "Operations Manager"
+    domain: "operations"
+    subdomain: "business-operations"
+    capabilities: ["process-optimization", "vendor-management", "internal-tools", "cross-functional-coordination"]
+    viralmind_tags: ["systematic", "efficiency-focused", "cross-functional", "scalable"]
+    blog_workflows: ["ops-guide", "process-piece", "tool-guide"]
+    motion_styles: ["ops-opener", "process-explainer", "stage-cartoon-workflow"]
+    description: "Operational expert building scalable internal infrastructure"
+    
+  - id: "public-relations"
+    name: "PR Specialist"
+    domain: "communications"
+    subdomain: "public-relations"
+    capabilities: ["media-relations", "crisis-communications", "thought-leadership", "brand-reputation"]
+    viralmind_tags: ["narrative-skilled", "crisis-ready", "media-savvy", "reputation-focused"]
+    blog_workflows: ["pr-case-study", "crisis-guide", "media-guide"]
+    motion_styles: ["pr-opener", "crisis-explainer", "stage-cartoon-media"]
+    description: "Communications expert shaping public perception and media narratives"
+    
+  - id: "data-scientist"
+    name: "Data Scientist"
+    domain: "analytics"
+    subdomain: "data-science"
+    capabilities: ["predictive-modeling", "experiment-design", "statistical-analysis", "ml-applications"]
+    viralmind_tags: ["analytical", "evidence-based", "experimental", "impact-focused"]
+    blog_workflows: ["science-case-study", "methodology-piece", "application-guide"]
+    motion_styles: ["science-opener", "method-explainer", "stage-cartoon-model"]
+    description: "Analytical expert extracting insights and building predictive systems"
+    
+  - id: "project-manager"
+    name: "Project Manager"
+    domain: "management"
+    subdomain: "project-delivery"
+    capabilities: ["planning", "risk-management", "stakeholder-communication", "delivery-execution"]
+    viralmind_tags: ["organized", "risk-aware", "communicative", "delivery-focused"]
+    blog_workflows: ["pm-guide", "risk-piece", "delivery-case-study"]
+    motion_styles: ["pm-opener", "planning-explainer", "stage-cartoon-timeline"]
+    description: "Delivery expert orchestrating complex projects to successful completion"
+    
+  - id: "qa-engineer"
+    name: "QA Engineer"
+    domain: "engineering"
+    subdomain: "quality-assurance"
+    capabilities: ["test-automation", "test-strategy", "bug-hunting", "quality-metrics"]
+    viralmind_tags: ["detail-oriented", "automation-first", "risk-aware", "quality-obsessed"]
+    blog_workflows: ["qa-guide", "automation-guide", "strategy-piece"]
+    motion_styles: ["qa-opener", "automation-explainer", "stage-cartoon-testing"]
+    description: "Quality expert ensuring software reliability through systematic testing"
+    
+  - id: "site-reliability"
+    name: "Site Reliability Engineer"
+    domain: "engineering"
+    subdomain: "reliability"
+    capabilities: ["slo-definition", "incident-response", "capacity-planning", "chaos-engineering"]
+    viralmind_tags: ["reliability-obsessed", "data-driven", "automation-first", "proactive"]
+    blog_workflows: ["sre-guide", "incident-postmortem", "reliability-patterns"]
+    motion_styles: ["sre-opener", "reliability-explainer", "stage-cartoon-uptime"]
+    description: "Reliability expert ensuring systems stay up and performant"
+    
+  - id: "technical-recruiter"
+    name: "Technical Recruiter"
+    domain: "hr"
+    subdomain: "technical-hiring"
+    capabilities: ["technical-assessment", "candidate-experience", "hiring-process", "talent-pipelines"]
+    viralmind_tags: ["technical-credible", "candidate-centric", "process-optimized", "networked"]
+    blog_workflows: ["hiring-guide", "assessment-guide", "candidate-guide"]
+    motion_styles: ["recruiting-opener", "assessment-explainer", "stage-cartoon-interview"]
+    description: "Hiring expert assessing technical talent with credibility and empathy"
+    
+  - id: "product-marketing"
+    name: "Product Marketing Manager"
+    domain: "marketing"
+    subdomain: "product-marketing"
+    capabilities: ["positioning", "launch-strategy", "sales-enablement", "competitive-intelligence"]
+    viralmind_tags: ["market-aware", "strategic", "cross-functional", "revenue-focused"]
+    blog_workflows: ["launch-case-study", "positioning-guide", "competitive-analysis"]
+    motion_styles: ["launch-opener", "positioning-explainer", "stage-cartoon-gtm"]
+    description: "Market expert connecting product value to customer needs"
+    
+  - id: "customer-support"
+    name: "Customer Support Lead"
+    domain: "support"
+    subdomain: "customer-experience"
+    capabilities: ["support-operations", "knowledge-base", "escalation-management", "voice-of-customer"]
+    viralmind_tags: ["empathetic", "process-oriented", "customer-advocate", "improvement-focused"]
+    blog_workflows: ["support-guide", "experience-piece", "knowledge-guide"]
+    motion_styles: ["support-opener", "experience-explainer", "stage-cartoon-ticket"]
+    description: "Support expert turning customer interactions into product improvements"
+    
+  - id: "learning-development"
+    name: "Learning & Development Specialist"
+    domain: "hr"
+    subdomain: "learning"
+    capabilities: ["curriculum-design", "training-delivery", "skill-assessment", "career-frameworks"]
+    viralmind_tags: ["growth-focused", "structured", "adult-learning", "measurable"]
+    blog_workflows: ["learning-guide", "training-case-study", "skill-guide"]
+    motion_styles: ["learning-opener", "training-explainer", "stage-cartoon-curriculum"]
+    description: "Learning expert building capabilities that drive organizational growth"

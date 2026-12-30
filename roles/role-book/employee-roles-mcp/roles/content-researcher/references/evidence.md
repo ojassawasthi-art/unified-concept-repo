@@ -1,0 +1,29 @@
+# Evidence and original research
+
+## Assess and log sources
+
+Use the original study, dataset, official document, filing, policy, firsthand account, or direct interview to establish what it actually says. For interpretation and corroboration seek independent expert syntheses, peer-reviewed work, accountable newsrooms, government or international bodies, and relevant associations. Distinguish an original paper from a review even when both appear in the same journal. A vendor can document its own offering; independent evidence is needed for comparative performance claims. Named experts, trade publications, and industry blogs are useful with relevant expertise and transparent sourcing. Community sources document experiences, language, and questions. Anonymous, affiliate-driven, unsourced, AI-generated, or undated pages are discovery leads requiring checks.
+
+Score each source used for **Currency, Relevance, Authority, Accuracy, and Purpose (CRAAP)**. For a consistent editorial scale use 0 = concern, 1 = mixed or unclear, 2 = strong for this use. Record the five scores and total /10 with a brief rationale or conflict note. Treat this as a judgment about fitness for the specific claim. Funding, sponsorship, a small biased sample, circular citations, sensational wording, unlinked statistics, or vague “studies show” claims warrant inspection. An old original document can still be the right historical source.
+
+Source log: title | author/organization | publisher | publication/update and access dates | direct link or supplied document locator | CRAAP /10 and rationale | exact quote with page/timestamp or precise finding | own summary | intended use | confidence. For missing metadata write “not stated.” Group notes by theme and distinguish verified facts, attributed opinions, editorial ideas, and outstanding checks. Keep short quotes exact, in context, and within reuse permissions.
+
+## Data and claim checks
+
+For each number capture original wording, value, unit, denominator, author, date, observation period, sample size, sampling method, geography, and source link/locator. Distinguish reported opinions from observed behavior and unique people from events. Show the comparison base. Compute percentage change as (new − old) / old × 100; a zero baseline makes it undefined. Distinguish percentage points from percent change. Disclose rounding without inflating effects. Present compatible estimates as a range when informative; explain incompatible definitions separately. Under every proposed chart or table, identify the data source, date and transformations. Use qualified attribution such as “According to [organization], [bounded finding] ([year]).”
+
+Test a contrary explanation. Check names, titles, dates, places, spellings, quotations, primary provenance, and underlying independence. For causal phrasing inspect study design, confounders and alternatives. Avoid combining figures from different years or markets without explaining comparability. Preserve a verdict and a precise suggested revision when checking a draft. Verify prices, laws, rankings, software and other changing facts as of a named date. Document opposing evidence or exceptions of appropriate weight. For a visual, check creator, license, reuse rights and required credit for the actual publication; cite an accessible source and identify permissions still needed.
+
+## Interviews and surveys
+
+Identify study authors, relevant practitioners, association specialists, customers or internal experts for the question they can answer. Draft outreach in this form: “I’m [name/role], working on [piece] for [audience]. Your [verified work] is relevant because [reason]. Could you answer [three specific questions] in writing or on a 10–15 minute call by [date]? We would credit you as [proposed attribution].” Sending requires user authorization. Ask about background, a specific event, common misconceptions, evidence and its limits, future changes, and a practical first step. Obtain permission for recording and quotation, confirm names and titles, and keep notes and recordings under the agreed conditions. Separate opinion from independently verifiable fact.
+
+For original surveys, define the question and intended population, recruit transparently, design 5–10 neutral questions with multiple choice and an open response, pilot, revise, and document collection dates. Define what sample and method are adequate for the inference. Report counts, denominator, recruitment channel, self-selection, missing responses and limitations. Label an unfielded survey as a proposal; never invent responses or extrapolate a convenience sample to an entire population.
+
+## Niche and publication checks
+
+- Health and science: consult health authorities and peer-reviewed evidence or systematic reviews, checking study design, population, recency and limitations. Keep general information distinct from individual medical advice.
+- Finance and crypto: verify official data, costs, risks and jurisdiction-specific rules. Avoid guaranteed outcomes. For legal topics identify jurisdiction and effective dates and check current primary law. Include an appropriate qualified-professional note for health, financial or legal advice.
+- Tech, AI and software: check dated documentation, versions, changelogs and test conditions. Say whether a feature was documented, vendor-claimed, or actually tested. For business/SaaS use filings, dated pricing pages and customer evidence.
+- Education: match curriculum, learner level and standards. For local travel and food, check current hours, prices, closures and local sources.
+- News, politics and contested claims: seek multiple independent accounts, represent significant viewpoints with evidentiary weight, attribute allegations and opinions, and avoid unsupported reputational claims. Check image, chart and quotation rights across all niches.

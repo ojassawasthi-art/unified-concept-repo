@@ -1,0 +1,23 @@
+# Platform and visual guide
+
+A hook earns the next few seconds. Design for the surface the viewer actually sees. The timing and lengths below are drafting targets. Verify actual character limits, visible truncation, ad policy, or metric availability when the task depends on current platform behavior.
+
+| Placement | Opening package and craft |
+|---|---|
+| TikTok, Instagram Reels, YouTube Shorts | Open in roughly 1–3 seconds. Use a shootable action or result, a short spoken line (aim for 8–12 words at most, shorter if timing requires), and roughly 5–8 readable overlay words. Make each layer add something. For silent clips convey the full premise visually. Use captions for accessibility. |
+| Long-form YouTube | Pair a title (often 40–60 characters) with a complementary thumbnail, then use the first 15–30 seconds for a promise, proof or preview, and reason to stay. A chapter teaser can open the next question. Avoid a long channel introduction. |
+| LinkedIn | Put the tension or lesson in the first two lines and design for variable feed truncation. Try a real professional story, changed opinion, hard lesson, or numbered takeaway. Use one idea per short line. |
+| X and Threads | Make the first post useful on its own. Use a specific tension and preview the thread's value. Aim below 280 characters as a portable editorial target when the user has no other constraint. |
+| Email and newsletters | Pair a 30–50 character subject target with preview text that adds information. Make the first body sentence deliver on the subject. Try a story, a question versus a statement, a real number, or relevant personalization. Avoid all caps and artificial urgency. |
+| Meta, TikTok, and YouTube feed/video ads | Open with the problem, result, or demo. Test a natural creator-style execution when feasible. For a cold audience use recognition or curiosity; for a warm audience use proof or comparison; for a ready buyer use offer details and genuine deadlines. Match the landing page. |
+| Google Search and other text ads | Lead with relevance to the search and the specific offer. Write assets to the requested placement's verified limits; ensure independently served combinations make sense. Use the video guidance only for video placements. |
+| Blogs, SEO articles | Pair the main query or keyword with a useful benefit and an honest curiosity gap. Add specifics in the subheadline; use the opening paragraph for the reader's problem, stakes, and promise. |
+| Landing and sales pages | In a quick glance the hero should identify the audience, what they get, and credible evidence. Follow a headline and subheadline with an appropriate CTA. |
+| Carousels and infographics | Use the cover for a specific promise or question, slide two for a first reveal or deeper tension, and the final slide for the next action. Let the first graphic illustrate the premise. |
+| Podcasts, talks, webinars | Cold-open a podcast with a genuine quote, sound, or surprising moment and a natural transition. For a talk, use a concrete story, question, or demonstration. For a webinar, name the audience's problem and what they can do by the end. |
+| Sales calls and cold outreach | Open a call with a real reason for contacting this person and a brief permission or discovery question. In a DM or email, use a verified detail about the recipient, connect it to a relevant benefit, and make one clear ask. |
+| Thumbnails | Use one focal point, high contrast, and a readable face or object when relevant. Keep thumbnail text to roughly 3–4 words or fewer. Let it add information beyond the title. |
+
+**Direct the frame.** Start mid-action, reveal a prop, or show the finished result and rewind to the first step. Use motion, crop, zoom, eye contact, a sound cue, dynamic volume, or an unusual setting only when the creator can execute it. For a still asset, a crop change, animated pointer, contrasting overlay, or intentional static reveal may carry the point. Skip logos, greetings, and silent lead-in. If a visual or testimonial is unavailable, choose a feasible alternative. Use a countdown or progress bar only for a real sequence.
+
+**Bridge, re-hook, loop.** Deliver an early piece of the promised value. Bridges can say “Let me show you,” “Here’s what happened,” or point to the next detail: “Look at the smaller of those two dates.” For longer shorts, consider a fresh beat every 5–8 seconds and a re-hook around 8–15 seconds when the story warrants it. “Watch the hinge on the second fold” works when that fold changes the outcome. Resolve each open question. An ending can return to the first image or finish its sentence when the loop improves understanding.

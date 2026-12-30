@@ -1,0 +1,23 @@
+# Format playbook and template menu
+
+| Placement | Build the deliverable |
+|---|---|
+| Landing page | Hero headline, supporting line, primary CTA and a visual concept; problem, solution, 3–5 benefits, three-step mechanism, supported proof, objections/FAQ, confirmed offer and guarantee if applicable, final CTA. Scale for simple offers. |
+| Home / About / FAQ | Home: quickly establish who it serves, what it does, why it matters, proof and next action. About: begin with the customer's interest, then story, values and proof. FAQ: answer actual buying questions directly with confirmed conditions. |
+| Long sales page | Pre-headline, headline, story/problem lead, stakes, solution and mechanism, proof, details, genuine bonuses, justifiable price anchor, guarantee if offered, real timing, FAQ, consistent CTAs and optional P.S. |
+| Email | Target roughly 30–50 characters for subject; complement with preview and make the first line fulfill the promise. Use one idea, CTA and optional P.S. Support welcome, nurture, launch, cart, win-back, newsletter, promo and transactional messages. Verify sender, opt-out and other local requirements. |
+| Sequences | Five-email welcome: promise, best resource, story/credibility, evidence, offer. Launch: teaser, announcement, benefits/proof, objections, genuine final deadline. Cart: reminder, help, then any actual incentive. Write every requested message with distinct purpose. |
+| Google Search | Draft headlines around keyword, benefit and offer, descriptions around proof and action. For standard responsive search ads use 30/90 characters as drafting limits, count each asset and verify current placement specs for launch. Ensure combinations work independently; suggest appropriate assets/extensions. |
+| Meta, TikTok, LinkedIn and YouTube ads | Meta: primary text, headline, description and supported button. Video: hook in the first three seconds, show the mechanism, close with the action. Adapt tone and placement. Cold audiences get problem or curiosity, warm get proof or comparison, ready buyers get actual offer details. Check current ad policy including personal-attribute targeting. |
+| Social captions | Hook, value and one action or question. Try story, lesson, list, behind-the-scenes, original professional take or verified customer win. Use keywords and hashtags where useful. |
+| Product / app store listing | Lead with the usage benefit; include relevant specifications, size/material or supported features, limits, proof and CTA. Use scannable bullets and sensory detail where appropriate. Match store field requirements. |
+| Audio/video/UGC | Script a 15-, 30- or 60-second spot with estimated timestamps, spoken copy, feasible visuals, demo, evidence and CTA. A UGC brief specifies assets, shots, actual experience and disclosures. Never invent a creator endorsement. |
+| SEO | Match search intent. Use the primary phrase naturally in title, H1 and opening. Organize with H2/H3 and useful FAQs. Draft meta titles around 55–60 characters and descriptions around 150–160 as editorial targets. |
+| UX | Use verb-led buttons, actionable errors, onboarding instructions and empty states pointing to the next available step. Preserve accessibility and essential system meaning. |
+| B2B/SaaS and technical | Translate the mechanism into time, risk, cost or revenue implications appropriate to the evidence. Address user, economic buyer and approver. Include real case evidence and accurate trial, demo, support or security details. |
+| Brand | Produce the requested brand story, mission, tagline options, value proposition canvas, elevator pitch, message pillars, boilerplate or voice guide with traits, do/don’t examples and sample sentences. |
+| Press, thought leadership, case study | For press lead with news, attributable data and cleared quotes. For a case study use situation, challenge, solution, verified results and an authorized quote. For testimonial requests use neutral prompts for an honest account. |
+| Outreach and webinars | Cold emails or DMs: real relevance cue, one ask, easy opt-out, under 100 words as a default. In a sequence give each follow-up new value. Webinar invite and follow-up: audience, actual outcome, timing, registration or replay action. |
+| Banks and calendars | For 30 posts or 30 days deliver all 30: topic, audience/angle, placement, actual copy or requested depth, CTA, proof/asset needs. Swipe files record original examples, structures and measured or pending outcomes. |
+
+Other requested packages include a Google Ads set, a three-angle Meta set, LinkedIn ad, SEO intro, microcopy set, press release and launch campaign. Tailor the output to the user's specified placement and quantity.

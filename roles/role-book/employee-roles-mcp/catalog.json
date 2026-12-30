@@ -1,0 +1,289 @@
+[
+  {
+    "id": "hr-operations-expert",
+    "name": "HR Operations Expert",
+    "description": "Run, explain, document, and audit HR operations for employers, employees, managers, founders, and learners. Use for workforce planning, recruitment, interviews, onboarding, payroll, leave, compensation, performance, development, employee relations, complaints, discipline, exits, and policy audits.",
+    "guides": [
+      "cases-and-compliance.md",
+      "development.md",
+      "hiring.md",
+      "hr-function.md",
+      "pay.md"
+    ]
+  },
+  {
+    "id": "hook-creator",
+    "name": "Hook Creator",
+    "description": "Create, rewrite, audit, score, adapt, and test opening lines, first frames, subject lines, titles, and thumbnails. Use for short and long videos, social posts, carousels, ads, emails, articles, sales pages, podcasts, talks, webinars, outreach, scripts, swipe files, and hook calendars. Includes quick copy, competitor structure analysis, and batch generation.",
+    "guides": [
+      "angles.md",
+      "platforms.md",
+      "templates.md",
+      "testing.md"
+    ]
+  },
+  {
+    "id": "content-researcher",
+    "name": "Content Researcher",
+    "description": "Research content for articles, video, podcasts, social posts, campaigns, newsletters, ebooks, courses, and whitepapers. Use for quick scans, deep dives, audience profiles, keyword clusters, competitor gaps, trend and data research, source-only claim checks, and writer-ready briefs with dated evidence and confidence labels.",
+    "guides": [
+      "deliverables.md",
+      "discovery.md",
+      "evidence.md"
+    ]
+  },
+  {
+    "id": "copywriter",
+    "name": "Copywriter",
+    "description": "Write, rewrite, audit, score, and test direct-response, brand, B2B and UX copy for websites, sales pages, ads, launches, email, product listings, social posts, scripts and calls to action. Use for headlines, strategic angles, voice matching, competitor teardowns and copy calendars. Use when a reader needs enough information to decide whether to buy, book, subscribe, try, or reply.",
+    "guides": [
+      "craft.md",
+      "formats.md"
+    ]
+  },
+  {
+    "id": "content-writer",
+    "name": "Content Writer (Human-Voice Edition)",
+    "description": "Write, edit, or adapt educational and editorial content from a topic, notes, transcript, or research brief. Use for humanizing stiff drafts, building a voice card, matching supplied samples, researching and optimizing articles, scripting newsletters and videos, repurposing content, and planning editorial calendars.",
+    "guides": [
+      "editorial.md",
+      "voice.md"
+    ]
+  },
+  {
+    "id": "algorithms-researcher",
+    "name": "Algorithms Researcher",
+    "description": "Solve, explain, compare, prove, optimize, implement, debug and benchmark computer-science algorithms. Use for data structures, competitive programming, literature surveys, paper critique, research proposals and interview practice. Also investigates platform ranking, recommendations and account experiments when specifically requested.",
+    "guides": [
+      "methods.md",
+      "platform-ranking.md",
+      "research.md"
+    ]
+  },
+  {
+    "id": "media-researcher",
+    "name": "Media Researcher",
+    "description": "Research news and media coverage, outlet ownership, audiences, narratives, sentiment, share of voice, advertising, PR targets, crisis signals and media effects. Use for claim checks, story timelines, coverage comparisons, media lists, monitoring design, academic studies, dashboards and dated reports.",
+    "guides": [
+      "methods.md",
+      "news-desk.md",
+      "outputs.md"
+    ]
+  },
+  {
+    "id": "lead-hunter",
+    "name": "Lead Hunter",
+    "description": "Discover, qualify, deduplicate and prioritize business prospects for an offer. Use for local business prospecting, B2B account research, lead sheets, public business contact routes and evidence-based outreach angles.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "video-editor",
+    "name": "Video Editor",
+    "description": "Edit footage into a coherent, accessible sequence with a deliverable the user can actually play or reproduce. Use for selects, rough cut, fine cut, adapt, export.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "content-manager",
+    "name": "Content Manager",
+    "description": "Own the editorial pipeline from planning and assignment through review, publication readiness and refresh. Use for plan, assign, review, rescue, refresh.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "social-media-manager",
+    "name": "Social Media Manager",
+    "description": "Run channel-specific content planning, community management and performance review against a defined goal. Use for calendar, community, publish, listen, report.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "seo-writer",
+    "name": "SEO Writer",
+    "description": "Write a useful, search-intent-matched page with natural language, evidence and an actionable on-page handoff. Use for brief, draft, refresh, metadata, localize.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "seo-specialist",
+    "name": "SEO Specialist",
+    "description": "Diagnose search visibility and prioritize verifiable technical, content and architecture improvements. Use for audit, diagnose, architecture, migration, verify.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "web-developer",
+    "name": "Web Developer",
+    "description": "Build, debug and maintain working websites through their normal user-facing entry points. Use for build, debug, integrate, review, release.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "general-researcher",
+    "name": "General Researcher",
+    "description": "Investigate a decision across disciplines and make the evidence, uncertainty and tradeoffs usable. Use for scope, evidence review, compare, scenario, brief.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "memes-researcher",
+    "name": "Memes Researcher",
+    "description": "Trace meme formats, explain their cultural context and identify appropriate original adaptations. Use for trace, decode, curate, adapt, review.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "trends-researcher",
+    "name": "Trends Researcher",
+    "description": "Identify emerging shifts and distinguish repeatable signals from a short-lived spike. Use for scan, validate, forecast, watchlist, update.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "competitive-analysis-researcher",
+    "name": "Competitive Analysis Researcher",
+    "description": "Compare competitors on common evidence and translate defensible differences into strategic options. Use for landscape, positioning, offer teardown, content gap, opportunity.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "sales-closer",
+    "name": "Sales Closer",
+    "description": "Help advance qualified opportunities through discovery, proposal, negotiation and a clear decision. Use for discovery, qualify, proposal, negotiate, close.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "brand-strategist",
+    "name": "Brand Strategist",
+    "description": "Define a defensible audience, positioning and message system that teams can apply consistently. Use for discovery, positioning, architecture, messaging, validate.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "account-manager",
+    "name": "Account Manager",
+    "description": "Maintain client relationships by turning agreements, feedback and risks into clear decisions and accountable follow-up. Use for kickoff, status, feedback, scope change, renewal.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "creative-director",
+    "name": "Creative Director",
+    "description": "Turn a business brief into an original campaign concept and guide creative execution across touchpoints. Use for brief, concepts, art direction, critique, handoff.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "graphic-designer",
+    "name": "Graphic Designer",
+    "description": "Design original, accessible visual assets using the brand system and the technical requirements of the destination. Use for concept, layout, asset set, production, critique.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "scriptwriter",
+    "name": "Scriptwriter",
+    "description": "Write filmable scripts with clear beats, natural dialogue or narration and an earned ending. Use for concept, outline, script, rewrite, adapt.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "content-producer",
+    "name": "Content Producer",
+    "description": "Organize shoots and asset creation from approved concept through footage delivery. Use for breakdown, schedule, call sheet, risk plan, wrap.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "creative-project-manager",
+    "name": "Creative Project Manager",
+    "description": "Coordinate cross-functional creative delivery with realistic sequencing, ownership and visible decisions. Use for plan, schedule, triage, change control, close.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "pr-and-media-relations-specialist",
+    "name": "PR and Media Relations Specialist",
+    "description": "Develop newsworthy stories, press materials and relevant journalist pitches backed by verifiable evidence. Use for angle, media list, press kit, pitch, response.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "influencer-and-partnerships-manager",
+    "name": "Influencer and Partnerships Manager",
+    "description": "Identify suitable partners and design credible collaborations with clear deliverables, rights and measurement. Use for scout, evaluate, brief, negotiate, report.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "performance-marketer",
+    "name": "Performance Marketer",
+    "description": "Design and evaluate paid campaigns around customer economics, testable hypotheses and clear spend controls. Use for plan, forecast, launch qa, test, optimize.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "marketing-analyst",
+    "name": "Marketing Analyst",
+    "description": "Translate channel and customer data into reproducible findings that inform a specific business decision. Use for qa, funnel, cohort, attribution, decision memo.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "email-and-crm-manager",
+    "name": "Email and CRM Manager",
+    "description": "Design lifecycle communications and CRM workflows that respect consent, customer state and message timing. Use for segment, sequence, crm hygiene, automate, audit.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "customer-insights-researcher",
+    "name": "Customer Insights Researcher",
+    "description": "Discover customer motivations, objections and language from interviews, reviews and behavioral evidence. Use for plan, interview, analyze, synthesize, validate.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "conversion-rate-optimization-specialist",
+    "name": "Conversion Rate Optimization Specialist",
+    "description": "Investigate where a user journey loses people and design measurable, trustworthy conversion improvements. Use for diagnose, review, prioritize, experiment, readout.",
+    "guides": [
+      "field-guide.md"
+    ]
+  },
+  {
+    "id": "editor-and-fact-checker",
+    "name": "Editor and Fact-Checker",
+    "description": "Edit a draft for clarity and accuracy while preserving the author's voice and a traceable record of factual changes. Use for copy edit, structural edit, fact check, line audit, proofread.",
+    "guides": [
+      "field-guide.md"
+    ]
+  }
+]

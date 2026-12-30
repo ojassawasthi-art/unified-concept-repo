@@ -1,0 +1,1 @@
+{"functions":{"api/index.py":{"includeFiles":"{catalog.json,roles/**,editorial/**,server.py,workflow.py}"}},"rewrites":[{"source":"/mcp","destination":"/api/index"}]}

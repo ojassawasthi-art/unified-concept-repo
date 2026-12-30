@@ -1,0 +1,179 @@
+# Role Book
+
+Role Book gives founders, marketers and small teams access to **34 specialist role playbooks and 49 field guides** through one Model Context Protocol (MCP) connector. Give your assistant a brief and ask for the full team, or call on one specialist for a focused task.
+
+[Quick start](#quick-start) · [How it works](#how-it-works) · [Self-host](#host-your-own-mcp-server) · [Languages and source files](#languages-and-source-files) · [Download source](https://github.com/ojassawasthi-art/Role-Book/blob/main/Marketing-Business-Roles-MCP.zip)
+
+## Role Book Editorial
+
+Ojas Awasthi’s editorial integration brings the research and review methods of Claude Blog and the project-aware workflows of Codex Blog into the Role Book MCP server. Start with one topic, article or export. Choose a focused editor or let all 34 roles review the work and return one deliverable.
+
+> Use Role Book Editorial to write a beginner’s guide to buying coffee beans in India. Use the full team. Put the article first, followed by sources, claims to verify and the team’s findings.
+
+| Tool | What to send | What happens |
+| --- | --- | --- |
+| `list_blog_workflows` | `{}` | Discover 30 editorial modes and their Role Book owners. |
+| `run_blog` | `{"brief":"Review this draft against its sources…","mode":"factcheck","full_team":false}` | The assistant applies the fact-check workflow to the draft and sources you supply. |
+| `run_blog` | `{"brief":"Draft a guide for first-time coffee buyers","mode":"write"}` | The seven-stage team review feeds one article with evidence and reasons. |
+
+The 30 modes cover planning, drafting, editing, search, multilingual content, distribution and measurement. Source material, account access and execution tools come from the connected client. For example, supply a Search Console export for decay analysis or connect an authorized analytics tool. The server exposes editorial instructions and validates team handoffs. It does not connect to a CMS or publish an article by itself.
+
+Existing users can refresh the MCP tools in their client to discover the two editorial tools alongside the four original tools. The endpoint stays the same.
+
+**Project credits.** Role Book integration and orchestration by Ojas Awasthi. Editorial methods draw on [Claude Blog by AgriciDaniel](https://github.com/AgriciDaniel/claude-blog) and [Codex Blog](https://github.com/ojassawasthi-art/codex-blog). Pinned source revisions and original notices are in the source package’s `editorial/` directory.
+
+## Quick start
+
+1. Copy the live endpoint below.
+2. Add it in ChatGPT or Claude using the steps for your app. Enter **Role Book** as the display name.
+3. Start a chat, enable Role Book, and send the sample brief.
+
+~~~text
+https://marketing-business-roles-mcp.vercel.app/mcp
+~~~
+
+**First brief**
+
+> Use Role Book’s full team to plan a coffee launch for Indian college students on a ₹50,000 budget. Give me one 30-day plan with owners, a budget split, five Reel hooks and success measures. Flag assumptions. Prioritize the first week.
+
+### ChatGPT setup
+
+1. Open **Plugins → + → Add custom MCP server** in an account or workspace that allows custom connections.
+2. Select **Server URL** and paste the endpoint above with its final `/mcp`.
+3. Set **Authentication** to **No authentication**. Review the trust prompt and choose **Create as a plugin**.
+4. Enable Role Book in a chat and ask it to list its tools.
+
+![Illustrated ChatGPT setup showing the URL, authentication choice and discovery test](https://github.com/ojassawasthi-art/Role-Book/raw/refs/heads/main/chatgpt-setup.gif)
+
+[Official ChatGPT setup guide](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
+
+### Claude setup
+
+1. Open the connector manager from **Customize → Connectors** or the **Plugins** sidebar, depending on your interface.
+2. Choose **Add → Custom → Web**, enter the display name and paste the endpoint.
+3. Select **No sign in**, leave request headers empty, and save. Enable Role Book under tool access in a chat.
+4. If the mobile app does not show the custom connector option, add it on Claude web using the same account.
+
+![Illustrated Claude setup showing a custom web connector and No sign in](https://github.com/ojassawasthi-art/Role-Book/raw/refs/heads/main/claude-setup.gif)
+
+[Official Claude connector guide](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
+
+## How it works
+
+ChatGPT or Claude sends your brief to `run_team`. Each specialist records a finding, its reason, the supporting detail and its basis (your brief, a source, an assumption or professional judgment). From stage two onward, each specialist identifies an earlier role it reviewed and explains what that finding changes. The server checks that peer references point backward and that every role supplies a finding and reason.
+
+**What you receive** is one report. It opens with the deliverable you requested, explains decisions and consequential disagreements, and closes with a compact table of all 34 findings, reasons and evidence. If a role has little bearing on the brief, its row explains why. Your connected assistant performs the reviews and synthesis. The server checks structure and coverage. Source accuracy depends on the evidence the assistant actually retrieved.
+
+**Example handoff.** For a café launch with a fixed budget and no conversion history, Customer Insights might flag repeat demand as an assumption. Performance Marketing can cite that finding to recommend testing a small campaign before scaling. Marketing Analytics can then propose tracking repeat orders. The final report ties the spend decision to those findings and names the evidence needed to revisit it.
+
+
+![One brief moving through seven review stages to a consolidated launch plan](https://github.com/ojassawasthi-art/Role-Book/raw/refs/heads/main/team-workflow.gif)
+
+| Stage | Participating roles |
+| --- | --- |
+| Understand the brief | Account Manager, General Researcher, Customer Insights Researcher, Content Researcher |
+| Study the market | Competitive Analysis Researcher, Trends Researcher, Media Researcher, Memes Researcher, Algorithms Researcher |
+| Set direction | Brand Strategist, Creative Director, Content Manager, Creative Project Manager, HR Operations Expert |
+| Develop the message | Hook Creator, Copywriter, Content Writer (Human-Voice Edition), Scriptwriter, SEO Writer |
+| Plan production | Graphic Designer, Content Producer, Video Editor, Web Developer, SEO Specialist |
+| Reach the audience | Social Media Manager, PR and Media Relations Specialist, Influencer and Partnerships Manager, Lead Hunter, Sales Closer |
+| Measure and review | Performance Marketer, Email and CRM Manager, Marketing Analyst, Conversion Rate Optimization Specialist, Editor and Fact-Checker |
+
+The chat client carries the notes between calls. The server receives the brief and notes supplied in those calls. You can run your own instance for briefs that should stay within your infrastructure, subject to your AI client’s data handling. Contacting leads, publishing posts and spending budget each require a separate authorized integration.
+
+### Two other ways to use Role Book
+
+- **One role.** Ask “Use only Lead Hunter. Build a scorecard to qualify the cafés in my supplied list.” The assistant can retrieve that role and its field guide directly.
+- **Without MCP.** Download the source ZIP, open `employee-roles-mcp/roles/hook-creator/SKILL.md`, and paste it into your chat with a brief. This gives you one role’s instructions.
+
+[Watch the 15-second example](https://github.com/ojassawasthi-art/Role-Book/blob/main/role-demo.mp4)
+
+## Languages and source files
+
+The application is written in **Python**. The role playbooks are **English-language Markdown** that you can read and edit independently. You can ask your assistant to return the finished plan in English, Hindi or Hinglish.
+
+| File in the extracted package | Purpose |
+| --- | --- |
+| `server.py`, `workflow.py` | Python MCP tools and seven-stage review logic |
+| `roles/<role-id>/SKILL.md`, `references/*.md` | Role instructions, field guides and templates |
+| `catalog.json` | Searchable IDs, descriptions and guide filenames |
+| `requirements.txt`, `verify.py` | Pinned Python MCP dependency and protocol checks |
+| `api/index.py`, `vercel.json` | Serverless entry point and routing for Vercel |
+| `Dockerfile` | Container build for the HTTP server |
+
+The GitHub root contains the README, media, MIT license, source ZIP and the Render YAML blueprint. Extract the ZIP before running Python commands.
+
+## Host your own MCP server
+
+1. Click [Deploy on Render](https://render.com/deploy?repo=https://github.com/ojassawasthi-art/Role-Book) and sign in. Fork the GitHub repo first if you want to maintain your own copy. For a fork, choose **New → Blueprint** in Render and select your repository.
+2. Review the single web service declared in `render.yaml`. It requests the free plan. Confirm the plan shown in your account and choose **Deploy**. No model API key or database is needed.
+3. Wait for **Live**. Copy the HTTPS URL from the Render service dashboard and append `/mcp`. For example, if Render assigns `https://your-service.onrender.com`, the connector URL is `https://your-service.onrender.com/mcp`.
+4. Add that URL to your client, enable the tools and ask **“List the available marketing roles and load Lead Hunter.”** A successful connection discovers six tools.
+
+The build extracts the checked-in source archive and installs its pinned MCP dependency. The server binds to all interfaces and reads the port supplied by Render. The public endpoint serves the bundled public guides without sign-in. Use only material intended for public distribution in the deployed archive.
+
+**If deployment stalls:** Check the Render build log for extraction or dependency errors. If discovery times out after the service has been idle, let it wake up and retry. A browser GET on `/mcp` does not test the MCP handshake. Use the client check below for that.
+
+[Render deployment guide](https://render.com/docs/deploy-to-render) · [Render web services](https://render.com/docs/web-services)
+
+## What the tools return
+
+| Tool | Example input | Result |
+| --- | --- | --- |
+| `run_team` | `{"brief":"Plan a coffee launch"}` | The next review stage. The assistant resubmits accumulated role notes until all 34 are present, then writes one answer. |
+| `list_roles` | `{"query":"lead"}` | Matching names, descriptions and role IDs. An empty query lists the catalog. |
+| `get_role` | `{"role_id":"lead-hunter"}` | The workflow and available guide filenames. |
+| `get_guide` | Role ID and an exact filename from the previous result | A field guide or template the assistant can apply to your brief. |
+
+The server supplies instructions. Research, drafting and analysis take place in the connected assistant. Live browsing, CRM updates and outreach require separate capabilities.
+
+## Run and verify locally
+
+Extract the ZIP and open the `employee-roles-mcp` folder. With Python 3.12 installed:
+
+~~~sh
+python -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python verify.py
+.venv/bin/python server.py --transport http
+~~~
+
+In another terminal in the same folder, run:
+
+~~~sh
+.venv/bin/python verify.py http://127.0.0.1:8000/mcp
+~~~
+
+To test your hosted service, replace the local URL with your actual HTTPS endpoint. On Windows use `.venv\Scripts\python.exe` in place of `.venv/bin/python`.
+
+### Claude Desktop with a local process
+
+After installing the requirements above, merge the following entry into your Claude Desktop MCP configuration. Replace both paths with absolute paths on your computer, then restart Claude Desktop. On Windows use the virtual environment’s `Scripts/python.exe` path.
+
+~~~json
+{"mcpServers":{"role-book":{"command":"/absolute/path/to/.venv/bin/python","args":["/absolute/path/to/server.py"]}}}
+~~~
+
+### Docker
+
+From inside the extracted folder:
+
+~~~sh
+docker build -t role-book .
+docker run --rm -p 127.0.0.1:8000:8000 role-book
+~~~
+
+## Troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| “Couldn't discover OAuth settings” | Select **No authentication** in ChatGPT or **No sign in** in Claude. Leave OAuth and header fields empty. |
+| No tools discovered | Paste the full HTTPS endpoint, including `/mcp`. A GitHub link opens the source. Test the endpoint with `verify.py` as described above. |
+| Only one role answers | Enable the connector and request “Use `run_team` and complete all seven stages.” If tool calls paused, continue in the same chat with the accumulated notes. |
+| A prospect list or campaign never appeared in another app | Role Book returns the plan in chat. To execute it, connect the relevant CRM or publishing tool and authorize the action. |
+
+## Contributing and license
+
+Edit a role’s Markdown workflow or reference files inside the extracted project, update the catalog when filenames change, and run the verifier. Rebuild the ZIP with `employee-roles-mcp/` as its top-level folder and omit local environments, caches and Git metadata. Submit the updated archive in a pull request and describe which role or server behavior changed. The Render build reads that archive on deployment.
+
+[MIT license](LICENSE). Each role includes its original license notice.

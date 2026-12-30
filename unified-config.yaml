@@ -1,0 +1,192 @@
+unified:
+  version: "1.0.0-beta"
+  name: "UNIFIED-CONCEPT-REPO"
+  description: "Unified AI-powered content creation, marketing, and intelligence platform"
+  
+  layers:
+    foundation:
+      enabled: true
+      config:
+        event_bus: true
+        plugin_registry: true
+        unified_config: true
+    
+    registry:
+      enabled: true
+      config:
+        capabilities_count: 705
+        cross_repo_validation: true
+        auto_discovery: true
+    
+    intelligence:
+      enabled: true
+      config:
+        providers: ["gemini", "openai", "anthropic", "nemotron", "local"]
+        default_provider: "gemini"
+        viral_threshold: 0.75
+        local_engine: true
+        cost_optimize: true
+    
+    content:
+      enabled: true
+      config:
+        claude: true
+        codex: true
+        auto_optimize: true
+        viral_threshold: 0.75
+    
+    motion:
+      enabled: true
+      config:
+        generators: ["opener", "explainer", "stage_cartoon"]
+        ae_bridge: true
+        anti_ppt: true
+    
+    roles:
+      enabled: true
+      config:
+        count: 34
+        persona_loader: true
+        mcp_bridge: true
+    
+    mcp:
+      enabled: true
+      config:
+        servers: 3
+        aggregation: true
+        rate_limit: 60
+        health_check_interval: 30
+    
+    orchestration:
+      enabled: true
+      config:
+        features: 5
+        autonomous: true
+        parallel_streams: 4
+    
+    studio:
+      enabled: true
+      config:
+        cli: true
+        dashboard: true
+        api: true
+  
+  defaults:
+    provider: "gemini"
+    viral_threshold: 0.75
+    auto_publish: false
+    dry_run: true
+    auto_optimize: true
+    max_parallel: 4
+  
+  features:
+    viral_blog:
+      enabled: true
+      platforms: ["blog", "linkedin", "twitter", "youtube", "tiktok"]
+      auto_trend_alignment: true
+      psychological_hooks: true
+      platform_optimization: true
+    
+    persona_motion:
+      enabled: true
+      motion_types: ["opener", "explainer", "stage_cartoon"]
+      psychological_triggers: true
+    
+    capability_marketplace:
+      enabled: true
+      auto_tutorial: true
+      motion_demo: true
+      mcp_binding: true
+    
+    autonomous_factory:
+      enabled: true
+      max_parallel_streams: 4
+      feedback_loops: true
+      auto_publish: false
+    
+    cross_platform_amplifier:
+      enabled: true
+      platforms: ["blog", "linkedin", "twitter", "youtube", "tiktok", "instagram"]
+      motion_variants: ["opener", "explainer", "stage_cartoon"]
+      capability_tagging: true
+  
+  providers:
+    gemini:
+      models: ["gemini-2.5-pro", "gemini-2.5-flash"]
+      default: "gemini-2.5-pro"
+      api_key_env: "GEMINI_API_KEY"
+    
+    openai:
+      models: ["gpt-5", "gpt-4o", "gpt-4o-mini"]
+      default: "gpt-4o"
+      api_key_env: "OPENAI_API_KEY"
+    
+    anthropic:
+      models: ["claude-sonnet-4", "claude-haiku"]
+      default: "claude-sonnet-4"
+      api_key_env: "ANTHROPIC_API_KEY"
+    
+    nemotron:
+      models: ["nemotron-3-ultra", "nemotron-4-340b"]
+      default: "nemotron-3-ultra"
+      api_key_env: "NVIDIA_API_KEY"
+    
+    local:
+      models: ["llama-3.1-70b", "llama-3.1-8b"]
+      default: "llama-3.1-8b"
+      enabled: true
+  
+  platforms:
+    blog:
+      enabled: true
+      adapter: "codex"
+    
+    linkedin:
+      enabled: true
+      adapter: "codex"
+      format: "article"
+    
+    twitter:
+      enabled: true
+      adapter: "codex"
+      format: "thread"
+      char_limit: 280
+    
+    youtube:
+      enabled: true
+      adapter: "motion"
+      format: "script"
+    
+    tiktok:
+      enabled: true
+      adapter: "motion"
+      format: "script"
+      duration_limit: 60
+    
+    instagram:
+      enabled: true
+      adapter: "motion"
+      format: "reel"
+      duration_limit: 90
+  
+  rate_limits:
+    default_rpm: 60
+    intelligence: 30
+    blog: 20
+    motion: 10
+    registry: 100
+  
+  health:
+    check_interval: 30
+    timeout: 10
+    retry_attempts: 3
+  
+  logging:
+    level: "INFO"
+    format: "json"
+    correlation_ids: true
+  
+  metrics:
+    enabled: true
+    interval: 60
+    export: "prometheus"
