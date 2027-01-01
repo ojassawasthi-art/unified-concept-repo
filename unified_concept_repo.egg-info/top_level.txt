@@ -1,0 +1,16 @@
+agents
+blog
+core
+docs
+features
+integrations
+intelligence
+mcp
+motion
+registry
+roles
+scripts
+skills
+studio
+tests
+unified

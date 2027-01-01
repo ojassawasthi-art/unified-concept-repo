@@ -263,7 +263,7 @@ pip install -r requirements.txt
 export GEMINI_API_KEY="xxx"
 export OPENAI_API_KEY="xxx"
 export ANTHROPIC_API_KEY="xxx"
-export NVIDIA_API_KEY="xxx"
+export NVIDIA_API_KEY="your-key"
 
 # Optional: Local models
 # ollama pull llama3.1:70b

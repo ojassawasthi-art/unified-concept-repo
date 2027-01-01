@@ -1,0 +1,41 @@
+# Render deployment config for UNIFIED-CONCEPT-REPO
+# https://render.com/docs/render-yaml
+
+services:
+  - type: web
+    name: unified-concept-repo
+    env: python
+    plan: free
+    region: oregon
+    buildCommand: "pip install -r requirements.txt && pip install -e ."
+    startCommand: "python scripts/render_server.py"
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: NVIDIA_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+
+  - type: worker
+    name: unified-autonomous-factory
+    env: python
+    plan: free
+    region: oregon
+    buildCommand: "pip install -r requirements.txt && pip install -e ."
+    startCommand: "python scripts/autonomous_worker.py"
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: NVIDIA_API_KEY
+        sync: false
+
+databases:
+  - name: unified-concept-db
+    plan: free
+    region: oregon
+    ipAllowList: []
